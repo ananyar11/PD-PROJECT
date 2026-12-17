@@ -1,0 +1,10 @@
+Model,Feature Type,Accuracy (%)
+Logistic Regression,Acoustic,58.0
+Random Forest,Acoustic,68.0
+SVM,Acoustic,64.0
+Logistic Regression,Wav2Vec2,70.0
+Random Forest,Wav2Vec2,61.0
+SVM,Wav2Vec2,64.0
+Logistic Regression,Fused,70.0
+Random Forest,Fused,61.0
+SVM,Fused,64.0
